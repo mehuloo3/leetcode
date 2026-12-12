@@ -1,17 +1,24 @@
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
-     int count=0;
-    for(int i=0;i<nums.size();i++)
-    {
-        int sum=0;
-        for(int j=i;j<nums.size();j++)
+        int i=0;
+        int j=0;
+        int maxi=0;
+        int c=0;
+        while(i<nums.size())
         {
-           sum=sum+nums[j];
-           if(sum==k)
-           count++;
+             int sum=0;
+             j=i;
+            while(j<nums.size()){
+            sum+=nums[j];
+             if(sum==k)
+             {
+                c++;
+             }
+             j++;
+            }
+            i++;
         }
-    }
-    return count;
+        return c;
     }
 };
