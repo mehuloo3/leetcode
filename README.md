@@ -125,6 +125,7 @@ for the problem solving
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/mehuloo3/leetcode/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/mehuloo3/leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0148-sort-list](https://github.com/mehuloo3/leetcode/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/mehuloo3/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/mehuloo3/leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -284,6 +285,7 @@ for the problem solving
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/mehuloo3/leetcode/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/mehuloo3/leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0147-insertion-sort-list](https://github.com/mehuloo3/leetcode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/mehuloo3/leetcode/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/mehuloo3/leetcode/tree/master/0234-palindrome-linked-list) |
